@@ -1,4 +1,6 @@
 # AGENTS.md — 공개 저장소 작업 규약
+> **Tool-call encoding**: Always write Korean (and other non-ASCII) strings in tool-call parameters as literal UTF-8; never as `\uXXXX` unicode escapes.
+
 
 ## 개요
 
